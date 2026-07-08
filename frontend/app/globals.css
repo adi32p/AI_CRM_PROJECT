@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 247 248 251;
+  --bg-surface: 255 255 255;
+  --bg-alt: 237 240 246;
+  --ink: 17 24 39;
+  --ink-muted: 100 110 130;
+  --ink-faint: 150 158 176;
+  --accent: 13 148 136;
+  --accent-hover: 15 118 110;
+  --border: 220 224 232;
+}
+
+.dark {
+  --bg: 11 18 32;
+  --bg-surface: 18 27 46;
+  --bg-alt: 26 37 64;
+  --ink: 231 236 245;
+  --ink-muted: 139 150 172;
+  --ink-faint: 91 101 121;
+  --accent: 94 234 212;
+  --accent-hover: 56 217 196;
+  --border: 139 150 172;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background-color: rgb(var(--bg));
+  color: rgb(var(--ink));
+}
+
+* {
+  border-color: rgb(var(--border) / 0.16);
+}
+
+::selection {
+  background: rgb(var(--accent) / 0.25);
+}
+
+/* Custom scrollbar for the data-dense tables */
+.themed-scroll::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+.themed-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.themed-scroll::-webkit-scrollbar-thumb {
+  background: rgb(var(--ink-faint) / 0.4);
+  border-radius: 999px;
+}
+.themed-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgb(var(--ink-faint) / 0.6);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
