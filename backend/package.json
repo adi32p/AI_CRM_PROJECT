@@ -9,6 +9,9 @@
     "start": "node dist/server.js",
     "lint": "tsc --noEmit"
   },
+  "engines": {
+    "node": ">=20"
+  },
   "dependencies": {
     "cors": "^2.8.5",
     "csv-parser": "^3.0.0",
@@ -31,9 +34,4 @@
     "tsx": "^4.19.2",
     "typescript": "^5.6.3"
   },
-  {
-  "engines": {
-    "node": ">=20"
-  }
-}
 }
